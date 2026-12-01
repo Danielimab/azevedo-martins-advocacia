@@ -66,16 +66,3 @@ Não precisa de instalação. Abra o `index.html` no navegador, ou use um servid
 # com a extensão Live Server do VS Code, ou:
 npx serve .
 ```
-
-## Publicar no GitHub Pages
-
-```bash
-git remote add origin https://github.com/SEU-USUARIO/azevedo-martins-advocacia.git
-git push -u origin main
-```
-
-Depois, no GitHub: **Settings → Pages → Branch: `main` / root → Save**.
-
-## Licença
-
-Projeto livre para fins de estudo e portfólio.
